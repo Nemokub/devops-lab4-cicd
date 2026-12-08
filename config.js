@@ -1,6 +1,6 @@
 // แก้ไขรหัสนิสิต (ขึ้นต้นด้วย 67 หรือ 68) และชื่อ-นามสกุลของตนเอง
 const STUDENT_CONFIG = {
-  studentId: "68020000",
+  studentId: "68025438",
   studentName: "ธนัชญา",
   backendApiUrl: "https://devops-teacher-api.onrender.com"
 };
